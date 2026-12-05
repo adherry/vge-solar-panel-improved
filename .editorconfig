@@ -1,4 +1,5 @@
-# Editor and `dotnet format` settings, matching the existing style of this repo.
+# Editor and `dotnet format` settings, the same in all own mods:
+# 4 spaces for C#, 2 spaces for XML/csproj.
 root = true
 
 [*]
@@ -6,6 +7,10 @@ charset = utf-8
 end_of_line = lf
 insert_final_newline = true
 
-[*.xml]
-indent_style = tab
+[*.cs]
+indent_style = space
 indent_size = 4
+
+[*.{xml,csproj}]
+indent_style = space
+indent_size = 2
