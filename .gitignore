@@ -5,3 +5,5 @@
 # /*/Assemblies
 # /.vscode
 # /Source
+Tests/bin/
+Tests/obj/
